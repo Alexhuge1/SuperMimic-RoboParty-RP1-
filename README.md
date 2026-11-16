@@ -1,17 +1,6 @@
 # SuperMimic on RoboParty RP1 (28 DoF)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/)
-[![PyTorch 2.9 + cu128](https://img.shields.io/badge/PyTorch-2.9%2Bcu128-EE4C2C.svg?logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![MuJoCo mjwarp](https://img.shields.io/badge/MuJoCo-mjwarp-1F6FEB.svg)](https://github.com/google-deepmind/mujoco_warp)
-
-[![Robots](https://img.shields.io/badge/robots-G1%20%7C%20RP1%20%7C%20RPO%20%7C%20Mars__v3-6A5ACD.svg)](#四个-profile-怎么切)
-[![RP1 norm_return](https://img.shields.io/badge/RP1%20norm__return-0.758-brightgreen.svg)](RESULTS.md)
-[![RP1 failed clips](https://img.shields.io/badge/RP1%20failed-3%20of%2040-brightgreen.svg)](RESULTS.md)
-[![Status](https://img.shields.io/badge/status-research-orange.svg)](#授权)
-
-[![GitHub last commit](https://img.shields.io/github/last-commit/track-tech/SuperMimic-RoboParty-RP1-.svg)](https://github.com/track-tech/SuperMimic-RoboParty-RP1-/commits/main)
-[![GitHub repo size](https://img.shields.io/github/repo-size/track-tech/SuperMimic-RoboParty-RP1-.svg)](https://github.com/track-tech/SuperMimic-RoboParty-RP1-)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/) [![MuJoCo mjwarp](https://img.shields.io/badge/MuJoCo-mjwarp-1F6FEB.svg)](https://github.com/google-deepmind/mujoco_warp) [![RP1](https://img.shields.io/badge/RP1-0.758%20%C2%B7%203%2F40-brightgreen.svg)](RESULTS.md) [![Status](https://img.shields.io/badge/status-research-orange.svg)](#授权)
 
 把 [Uni-SuperMimic](https://github.com/Motphys/Uni-SuperMimic)（SuperMimic 在 UniLab 上的独立复现）
 移植到 **RoboParty RP1**（28 个驱动关节），并让同一份代码同时支持 **Unitree G1**（29 DoF）、
