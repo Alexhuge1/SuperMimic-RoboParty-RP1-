@@ -1,6 +1,6 @@
 # SuperMimic on RoboParty RP1 (28 DoF)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/) [![MuJoCo mjwarp](https://img.shields.io/badge/MuJoCo-mjwarp-1F6FEB.svg)](https://github.com/google-deepmind/mujoco_warp) [![RP1](https://img.shields.io/badge/RP1-0.758%20%C2%B7%203%2F40-brightgreen.svg)](RESULTS.md) [![Status](https://img.shields.io/badge/status-research-orange.svg)](#授权)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Python 3.11](https://img.shields.io/badge/Python-3.11-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/) [![PyTorch 2.9](https://img.shields.io/badge/PyTorch-2.9-EE4C2C.svg?logo=pytorch&logoColor=white)](https://pytorch.org/) [![MuJoCo mjwarp](https://img.shields.io/badge/MuJoCo-mjwarp-1F6FEB.svg)](https://github.com/google-deepmind/mujoco_warp) [![Robots](https://img.shields.io/badge/robots-G1%C2%B7RP1%C2%B7RPO%C2%B7Mars__v3-6A5ACD.svg)](#四个-profile-怎么切) [![RP1](https://img.shields.io/badge/RP1-0.758%20%C2%B7%203%2F40-brightgreen.svg)](RESULTS.md) [![Status](https://img.shields.io/badge/status-research-orange.svg)](#授权)
 
 把 [Uni-SuperMimic](https://github.com/Motphys/Uni-SuperMimic)（SuperMimic 在 UniLab 上的独立复现）
 移植到 **RoboParty RP1**（28 个驱动关节），并让同一份代码同时支持 **Unitree G1**（29 DoF）、
